@@ -1,0 +1,47 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA y15
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote y15 (12 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA y25
+
+
+NOTE: Read 12 rows from y15.
+NOTE: Wrote y25 (12 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA before_pan19 during_pan19
+
+NOTE: Multi-output DATA step splits stream into: before_pan19 during_pan19
+
+NOTE: Read 12 rows from y25.
+NOTE: Wrote before_pan19 (12 rows, 8 columns).
+NOTE: Wrote during_pan19 (2 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SURVEYREG data=before_pan19
+
+NOTE: Using Python scipy version 1.16.3
+NOTE: ODS plot written: surveyreg_residuals_vs_predicted.spec.json
+NOTE: ODS plot written: surveyreg_residual_histogram_panel.spec.json
+NOTE: ODS plot written: surveyreg_residuals_vs_obs_order.spec.json
+NOTE: ODS plot written: surveyreg_qq_plot.spec.json
+NOTE: PROC SURVEYREG completed.
+NOTE: ODS Graphics is OFF.
+NOTE: PROC SURVEYREG data=before_pan19
+
+NOTE: Using Python scipy version 1.16.3
+NOTE: PROC SURVEYREG completed.
+NOTE: ODS Graphics is OFF.
+NOTE: PROC SURVEYREG data=before_pan19
+
+NOTE: Using Python scipy version 1.16.3
+NOTE: PROC SURVEYREG completed.
+NOTE: ODS Graphics is OFF.

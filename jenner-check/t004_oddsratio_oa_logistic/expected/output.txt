@@ -1,0 +1,111 @@
+
+                      The SURVEYLOGISTIC Procedure
+
+  Number of Strata                2
+  Number of Clusters              6
+  Number of Observations         12
+  Number of Events                6
+  Number of Non-Events            6
+  Link Function               logit
+  Variance Method            TAYLOR
+
+                Model Fit Statistics
+
+  -2 Log Likelihood         15.3192
+  AIC                       19.3192
+  SC                        20.2890
+
+                  Analysis of Maximum Likelihood Estimates
+
+Parameter                             Estimate       Std Error     t Value    Pr > |t|
+--------------------------------------------------------------------------------------
+Intercept                             0.803813        0.802174      1.0020      0.3730
+period                2              -1.356378        1.596104     -0.8498      0.4433
+--------------------------------------------------------------------------------------
+
+                         Odds Ratio Estimates
+
+Effect                    Odds Ratio
+------------------------------------
+period 2 vs 1                 0.2576
+------------------------------------
+
+                       Association of Predicted Probabilities
+
+  Percent Concordant      44.4
+  Percent Discordant      11.1
+  c Statistic           0.6667
+
+                      The SURVEYLOGISTIC Procedure
+
+  Number of Strata                2
+  Number of Clusters              6
+  Number of Observations         12
+  Number of Events                5
+  Number of Non-Events            7
+  Link Function               logit
+  Variance Method            TAYLOR
+
+                Model Fit Statistics
+
+  -2 Log Likelihood         16.0338
+  AIC                       20.0338
+  SC                        21.0036
+
+                  Analysis of Maximum Likelihood Estimates
+
+Parameter                             Estimate       Std Error     t Value    Pr > |t|
+--------------------------------------------------------------------------------------
+Intercept                             0.184734        0.689767      0.2678      0.8021
+period                2              -0.737299        1.365053     -0.5401      0.6178
+--------------------------------------------------------------------------------------
+
+                         Odds Ratio Estimates
+
+Effect                    Odds Ratio
+------------------------------------
+period 2 vs 1                 0.4784
+------------------------------------
+
+                       Association of Predicted Probabilities
+
+  Percent Concordant      34.3
+  Percent Discordant      17.1
+  c Statistic           0.5857
+
+                      The SURVEYLOGISTIC Procedure
+
+  Number of Strata                2
+  Number of Clusters              6
+  Number of Observations         12
+  Number of Events                6
+  Number of Non-Events            6
+  Link Function               logit
+  Variance Method            TAYLOR
+
+                Model Fit Statistics
+
+  -2 Log Likelihood         15.3022
+  AIC                       19.3022
+  SC                        20.2721
+
+                  Analysis of Maximum Likelihood Estimates
+
+Parameter                             Estimate       Std Error     t Value    Pr > |t|
+--------------------------------------------------------------------------------------
+Intercept                             0.639344        0.819194      0.7805      0.4787
+period                2              -1.204846        1.607433     -0.7495      0.4952
+--------------------------------------------------------------------------------------
+
+                         Odds Ratio Estimates
+
+Effect                    Odds Ratio
+------------------------------------
+period 2 vs 1                 0.2997
+------------------------------------
+
+                       Association of Predicted Probabilities
+
+  Percent Concordant      44.4
+  Percent Discordant      11.1
+  c Statistic           0.6667

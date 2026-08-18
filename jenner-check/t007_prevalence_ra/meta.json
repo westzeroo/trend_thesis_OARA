@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_prevalence_ra",
+  "source_file": "Prevalence_RA.sas",
+  "source_blob_sha": "bfdc8956b876ca612c05b9a1984ee78f97e93a79",
+  "source_commit": "be44e2fbe5f6bcec46cfc9937cb0612f105844e1",
+  "notes": "Table 2 (both-sexes RA branch, mirror of Prevalence_OA.sas but for rheumatoid arthritis): recodes into per-covariate RA-prevalence binary flags, then a weighted PROC SURVEYFREQ. Source wraps the identical table list in `by period;` to repeat it per analysis period; this bundle runs the same recode + table list for a single period (all 16 covariate outcomes, unmodified from source). Mock y14-shaped data (12 rows) replaces the real KNHANES panel."
+}

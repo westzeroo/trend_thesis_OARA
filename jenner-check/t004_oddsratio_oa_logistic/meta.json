@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_oddsratio_oa_logistic",
+  "source_file": "Odds_ratio_OA.sas",
+  "source_blob_sha": "c4c83c58ef5249ca22c8799334247de51ff195aa",
+  "source_commit": "be44e2fbe5f6bcec46cfc9937cb0612f105844e1",
+  "notes": "Table 3 (period-pair c1, male branch): the %logistic_model macro (unmodified) wraps PROC SURVEYLOGISTIC (strata/cluster/weight design, CLASS period ref-coded) and is called for the 'both', 'a1_b', and 's1_b' outcomes -- source calls it for 14 outcomes across 6 adjacent period pairs, all structurally identical. Mock y15-shaped data (12 rows) replaces the real KNHANES-derived prevalence dataset; macro body and call pattern are unmodified from source."
+}

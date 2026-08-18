@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_data_preprocessing",
+  "source_file": "Data_preprocessing_OA_RA.sas",
+  "source_blob_sha": "1160988ab3f5d7616e1496ce1d15bb181d6fa47a",
+  "source_commit": "be44e2fbe5f6bcec46cfc9937cb0612f105844e1",
+  "notes": "Renames raw KNHANES columns (BS3_1->smoking, DM2_dg->osteo, DM3_dg->rheum), classifies education/smoking, merges annual waves, recodes disease flags, derives age group and BMI category, via PROC FREQ. External LIBNAME WEZE (local OneDrive KNHANES extracts) replaced with two inline mock waves (2020, 2021) shaped like the real HNxx_all columns; recode logic and keep-list are unmodified from source."
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_trend_surveyreg",
+  "source_file": "Trend_oa_full_ver.sas",
+  "source_blob_sha": "9ccccadb88039cd37aedc925a8f519e6621276d6",
+  "source_commit": "be44e2fbe5f6bcec46cfc9937cb0612f105844e1",
+  "notes": "Table 2 sub / B-value trend block (~source lines 1787-1826): converts the character period label back to numeric, splits into pre-/during-pandemic windows, then the %surveyreg_model macro (unmodified) wraps PROC SURVEYREG per outcome for a linear trend across period_2. Source calls it for 14 outcomes per window; this bundle runs 3 representative outcomes (both, a1_b, s1_b) for the pre-pandemic window. Mock y15-shaped data (12 rows, period stored as character per Data_preprocessing_OA_RA.sas) replaces the real KNHANES panel; macro body and MODEL statement are unmodified from source."
+}

@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T11:56:00Z",
+  "_captured_run_id": "r_f98c587f5a804ac591404b07325e4ab1",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote HN20_all (6 rows, 15 columns).",
+    "NOTE: Wrote y (12 rows, 16 columns).",
+    "NOTE: PROC FREQ statement used.",
+    "NOTE: Wrote y3 (12 rows, 19 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,113 @@
+
+                      The SURVEYLOGISTIC Procedure
+
+  Number of Strata                2
+  Number of Clusters              6
+  Number of Observations         12
+  Number of Events                6
+  Number of Non-Events            6
+  Link Function               logit
+  Variance Method            TAYLOR
+
+                Model Fit Statistics
+
+  -2 Log Likelihood         16.7911
+  AIC                       22.7911
+  SC                        24.2459
+
+                  Analysis of Maximum Likelihood Estimates
+
+Parameter                             Estimate       Std Error     t Value    Pr > |t|
+--------------------------------------------------------------------------------------
+Intercept                             0.190044        0.048827      3.8922      0.0177
+age_gg                2              -0.110001        0.266663     -0.4125      0.7011
+age_gg                3               0.147119        0.057897      2.5410      0.0639
+--------------------------------------------------------------------------------------
+
+                         Odds Ratio Estimates
+
+Effect                    Odds Ratio
+------------------------------------
+age_gg 2 vs 1                 0.8958
+age_gg 3 vs 1                 1.1585
+------------------------------------
+
+                       Association of Predicted Probabilities
+
+  Percent Concordant      33.3
+  Percent Discordant      33.3
+  c Statistic           0.5000
+
+                      The SURVEYLOGISTIC Procedure
+
+  Number of Strata                2
+  Number of Clusters              6
+  Number of Observations         12
+  Number of Events                6
+  Number of Non-Events            6
+  Link Function               logit
+  Variance Method            TAYLOR
+
+                Model Fit Statistics
+
+  -2 Log Likelihood         15.4599
+  AIC                       19.4599
+  SC                        20.4297
+
+                  Analysis of Maximum Likelihood Estimates
+
+Parameter                             Estimate       Std Error     t Value    Pr > |t|
+--------------------------------------------------------------------------------------
+Intercept                             1.065070        0.681532      1.5628      0.1931
+sex                   2              -1.684413        1.455406     -1.1573      0.3115
+--------------------------------------------------------------------------------------
+
+                         Odds Ratio Estimates
+
+Effect                    Odds Ratio
+------------------------------------
+sex 2 vs 1                    0.1856
+------------------------------------
+
+                       Association of Predicted Probabilities
+
+  Percent Concordant      44.4
+  Percent Discordant      11.1
+  c Statistic           0.6667
+
+                      The SURVEYLOGISTIC Procedure
+
+  Number of Strata                2
+  Number of Clusters              6
+  Number of Observations         12
+  Number of Events                6
+  Number of Non-Events            6
+  Link Function               logit
+  Variance Method            TAYLOR
+
+                Model Fit Statistics
+
+  -2 Log Likelihood          1.4926
+  AIC                        5.4926
+  SC                         6.4624
+
+                  Analysis of Maximum Likelihood Estimates
+
+Parameter                             Estimate       Std Error     t Value    Pr > |t|
+--------------------------------------------------------------------------------------
+Intercept                             2.844909        0.047784     59.5364      0.0000
+smoking_2             2              -5.500964        0.036017   -152.7313      0.0000
+--------------------------------------------------------------------------------------
+
+                         Odds Ratio Estimates
+
+Effect                    Odds Ratio
+------------------------------------
+smoking_2 2 vs 1              0.0041
+------------------------------------
+
+                       Association of Predicted Probabilities
+
+  Percent Concordant     100.0
+  Percent Discordant       0.0
+  c Statistic           1.0000

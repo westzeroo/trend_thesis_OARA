@@ -1,0 +1,13 @@
+{
+  "_captured_at": "2026-08-18T12:12:00Z",
+  "_captured_run_id": "r_2ebb305e8e0547708225b352734c8589",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote y37 (12 rows, 7 columns).",
+    "NOTE: PROC SURVEYLOGISTIC data=y37",
+    "NOTE: PROC SURVEYLOGISTIC completed."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR", "Unlicensed", "Get a license"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
