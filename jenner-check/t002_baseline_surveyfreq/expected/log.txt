@@ -1,0 +1,36 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA y7
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote y7 (12 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SORT data=y7
+
+NOTE: Read 12 rows from y7.
+NOTE: Wrote y7 (12 rows, 12 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SURVEYFREQ data=y7
+
+NOTE: Using Python scipy version 1.16.3
+NOTE: PROC SURVEYFREQ completed.
+NOTE: PROC SURVEYFREQ data=y7
+
+NOTE: Using Python scipy version 1.16.3
+NOTE: PROC SURVEYFREQ completed.
+NOTE: PROC SORT data=y7
+
+NOTE: Read 12 rows from y7.
+NOTE: Wrote y7 (12 rows, 12 columns).
+NOTE: PROC SORT statement used.
+NOTE: PROC SURVEYFREQ data=y7
+
+NOTE: Using Python scipy version 1.16.3
+NOTE: PROC SURVEYFREQ completed.
+NOTE: PROC SURVEYFREQ data=y7
+
+NOTE: Using Python scipy version 1.16.3
+NOTE: PROC SURVEYFREQ completed.

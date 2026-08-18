@@ -1,0 +1,14 @@
+{
+  "_captured_at": "2026-08-18T12:35:00Z",
+  "_captured_run_id": "r_9fbe285cc65945ef94105426e81ec8e2",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote y8",
+    "NOTE: PROC SORT statement used.",
+    "NOTE: PROC SURVEYFREQ data=y15",
+    "NOTE: PROC SURVEYFREQ completed."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

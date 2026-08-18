@@ -1,0 +1,22 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA y37
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote y37 (12 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SURVEYLOGISTIC data=y37
+
+NOTE: Using Python statsmodels version 0.14.6
+NOTE: PROC SURVEYLOGISTIC completed.
+NOTE: PROC SURVEYLOGISTIC data=y37
+
+NOTE: Using Python statsmodels version 0.14.6
+NOTE: PROC SURVEYLOGISTIC completed.
+NOTE: PROC SURVEYLOGISTIC data=y37
+
+NOTE: Using Python statsmodels version 0.14.6
+NOTE: PROC SURVEYLOGISTIC completed.

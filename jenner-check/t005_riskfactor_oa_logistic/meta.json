@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_riskfactor_oa_logistic",
+  "source_file": "Risk_factors_OA.sas",
+  "source_blob_sha": "2e0d9003f8e7940e9e6c4bb6e5b02b814d9cae9f",
+  "source_commit": "be44e2fbe5f6bcec46cfc9937cb0612f105844e1",
+  "notes": "Overall-window OA risk-factor block: the %risk_factor(ref_value, class_variable) macro (unmodified) wraps PROC SURVEYLOGISTIC with a ref-coded CLASS covariate against the osteo outcome. Source sweeps 15 covariate/reference combinations per period-window (overall / before-pandemic / during-pandemic); this bundle runs 3 representative covariates (age_gg, sex, smoking_2) from the overall window. Mock y37-shaped data (12 rows) replaces the real KNHANES-derived analytic panel; macro body and model statement are unmodified from source."
+}

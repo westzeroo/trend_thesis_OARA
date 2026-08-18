@@ -1,0 +1,120 @@
+
+                         The SURVEYREG Procedure
+
+  Number of Observations          12
+
+  Dependent Variable: both
+
+  Stratum Variables: kstrata
+  Cluster Variables: PSU
+  Weight Variable: wt_ind
+
+                      Estimated Regression Coefficients
+
+Parameter                   Estimate       Std Error     t Value    Pr > |t|        Lower CL        Upper CL
+------------------------------------------------------------------------------------------------------------
+Intercept                   0.477667        0.034363     13.9006      0.0008        0.368308        0.587025
+period_2                    0.015526        0.015172      1.0234      0.3814       -0.032756        0.063809
+------------------------------------------------------------------------------------------------------------
+
+                      Model-Based Standard Errors
+
+Parameter                 |Estimate|   Model Std Err  Design Std Err
+--------------------------------------------------------------------
+Intercept                   0.477667        0.345687        0.034363
+period_2                    0.015526        0.111806        0.015172
+--------------------------------------------------------------------
+
+  R-Square = 0.0019
+  Root MSE = 0.3987
+  Dependent Mean = 0.5204
+  Denominator DF = 3
+  Model DF = 10
+  MSE = 0.1589
+
+  Estimated Covariance Matrix
+
+                    Intercept      PERIOD_2
+Intercept            0.001181     -0.000377
+PERIOD_2            -0.000377      0.000230
+
+
+                         The SURVEYREG Procedure
+
+  Number of Observations          12
+
+  Dependent Variable: a1_b
+
+  Stratum Variables: kstrata
+  Cluster Variables: PSU
+  Weight Variable: wt_ind
+
+                      Estimated Regression Coefficients
+
+Parameter                   Estimate       Std Error     t Value    Pr > |t|        Lower CL        Upper CL
+------------------------------------------------------------------------------------------------------------
+Intercept                   0.477667        0.034363     13.9006      0.0008        0.368308        0.587025
+period_2                    0.015526        0.015172      1.0234      0.3814       -0.032756        0.063809
+------------------------------------------------------------------------------------------------------------
+
+                      Model-Based Standard Errors
+
+Parameter                 |Estimate|   Model Std Err  Design Std Err
+--------------------------------------------------------------------
+Intercept                   0.477667        0.345687        0.034363
+period_2                    0.015526        0.111806        0.015172
+--------------------------------------------------------------------
+
+  R-Square = 0.0019
+  Root MSE = 0.3987
+  Dependent Mean = 0.5204
+  Denominator DF = 3
+  Model DF = 10
+  MSE = 0.1589
+
+  Estimated Covariance Matrix
+
+                    Intercept      PERIOD_2
+Intercept            0.001181     -0.000377
+PERIOD_2            -0.000377      0.000230
+
+
+                         The SURVEYREG Procedure
+
+  Number of Observations          12
+
+  Dependent Variable: s1_b
+
+  Stratum Variables: kstrata
+  Cluster Variables: PSU
+  Weight Variable: wt_ind
+
+                      Estimated Regression Coefficients
+
+Parameter                   Estimate       Std Error     t Value    Pr > |t|        Lower CL        Upper CL
+------------------------------------------------------------------------------------------------------------
+Intercept                   0.510765        0.030530     16.7299      0.0005        0.413604        0.607925
+period_2                   -0.003343        0.008754     -0.3819      0.7280       -0.031204        0.024517
+------------------------------------------------------------------------------------------------------------
+
+                      Model-Based Standard Errors
+
+Parameter                 |Estimate|   Model Std Err  Design Std Err
+--------------------------------------------------------------------
+Intercept                   0.510765        0.346291        0.030530
+period_2                    0.003343        0.112001        0.008754
+--------------------------------------------------------------------
+
+  R-Square = 0.0001
+  Root MSE = 0.3994
+  Dependent Mean = 0.5016
+  Denominator DF = 3
+  Model DF = 10
+  MSE = 0.1595
+
+  Estimated Covariance Matrix
+
+                    Intercept      PERIOD_2
+Intercept            0.000932     -0.000127
+PERIOD_2            -0.000127      0.000077
+

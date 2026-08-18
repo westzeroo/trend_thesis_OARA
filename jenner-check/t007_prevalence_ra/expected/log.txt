@@ -1,0 +1,142 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA y14
+
+NOTE: Processing inline DATALINES (12 lines)
+
+NOTE: Read 12 rows from DATALINES.
+NOTE: Wrote y14 (12 rows, 12 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA y17
+
+
+NOTE: Read 12 rows from y14.
+NOTE: Wrote y17 (12 rows, 13 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA y17
+
+
+NOTE: Read 12 rows from y17.
+NOTE: Wrote y17 (12 rows, 14 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA y17
+
+
+NOTE: Read 12 rows from y17.
+NOTE: Wrote y17 (12 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA y17
+
+
+NOTE: Read 12 rows from y17.
+NOTE: Wrote y17 (12 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA y17
+
+
+NOTE: Read 12 rows from y17.
+NOTE: Wrote y17 (12 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA y17
+
+
+NOTE: Read 12 rows from y17.
+NOTE: Wrote y17 (12 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA y17
+
+
+NOTE: Read 12 rows from y17.
+NOTE: Wrote y17 (12 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA y17
+
+
+NOTE: Read 12 rows from y17.
+NOTE: Wrote y17 (12 rows, 20 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA y17
+
+
+NOTE: Read 12 rows from y17.
+NOTE: Wrote y17 (12 rows, 21 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA y17
+
+
+NOTE: Read 12 rows from y17.
+NOTE: Wrote y17 (12 rows, 22 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA y17
+
+
+NOTE: Read 12 rows from y17.
+NOTE: Wrote y17 (12 rows, 23 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA y17
+
+
+NOTE: Read 12 rows from y17.
+NOTE: Wrote y17 (12 rows, 24 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA y17
+
+
+NOTE: Read 12 rows from y17.
+NOTE: Wrote y17 (12 rows, 25 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA y17
+
+
+NOTE: Read 12 rows from y17.
+NOTE: Wrote y17 (12 rows, 26 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA y17
+
+
+NOTE: Read 12 rows from y17.
+NOTE: Wrote y17 (12 rows, 27 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA y17
+
+
+NOTE: Read 12 rows from y17.
+NOTE: Wrote y17 (12 rows, 28 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SURVEYFREQ data=y17
+
+NOTE: Using Python scipy version 1.16.3
+NOTE: PROC SURVEYFREQ completed.

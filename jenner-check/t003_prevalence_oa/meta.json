@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_prevalence_oa",
+  "source_file": "Prevalence_OA.sas",
+  "source_blob_sha": "adeed01421238cf94e98cc04c3b4b80ba80bb4c4",
+  "source_commit": "be44e2fbe5f6bcec46cfc9937cb0612f105844e1",
+  "notes": "Table 2 (male branch): recodes education/income/smoking/BMI into 2-level groups, derives per-covariate OA-prevalence binary flags, then a weighted PROC SURVEYFREQ. Source's female and both-sexes blocks are structurally identical repeats of this one, so only the male block is included for diversity. Source wraps the table list in `by period;` to repeat it per analysis period; this bundle runs it for a single period. Mock y7-shaped data (12 rows) replaces the real KNHANES panel; recode thresholds and PROC SURVEYFREQ table list are unmodified from source."
+}

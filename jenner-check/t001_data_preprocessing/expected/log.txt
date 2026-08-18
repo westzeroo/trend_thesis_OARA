@@ -1,0 +1,172 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA HN20_all
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote HN20_all (6 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA HN21_all
+
+NOTE: Processing inline DATALINES (6 lines)
+
+NOTE: Read 6 rows from DATALINES.
+NOTE: Wrote HN21_all (6 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA HN20_all
+
+
+NOTE: Read 6 rows from HN20_all.
+NOTE: Wrote HN20_all (6 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA HN21_all
+
+
+NOTE: Read 6 rows from HN21_all.
+NOTE: Wrote HN21_all (6 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA HN20_all
+
+
+NOTE: Read 6 rows from HN20_all.
+NOTE: Wrote HN20_all (6 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA HN21_all
+
+
+NOTE: Read 6 rows from HN21_all.
+NOTE: Wrote HN21_all (6 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA HN20_all
+
+
+NOTE: Read 6 rows from HN20_all.
+NOTE: Wrote HN20_all (6 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA HN21_all
+
+
+NOTE: Read 6 rows from HN21_all.
+NOTE: Wrote HN21_all (6 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA HN20_all
+
+
+NOTE: Read 6 rows from HN20_all.
+NOTE: Wrote HN20_all (6 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA HN21_all
+
+
+NOTE: Read 6 rows from HN21_all.
+NOTE: Wrote HN21_all (6 rows, 15 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA educ_20
+
+
+NOTE: Read 6 rows from HN20_all.
+NOTE: Wrote educ_20 (6 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA educ_21
+
+
+NOTE: Read 6 rows from HN21_all.
+NOTE: Wrote educ_21 (6 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA smoking_20
+
+
+NOTE: Read 6 rows from educ_20.
+NOTE: Wrote smoking_20 (6 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA smoking_21
+
+
+NOTE: Read 6 rows from educ_21.
+NOTE: Wrote smoking_21 (6 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA y
+
+
+NOTE: Read 6 rows from smoking_20.
+NOTE: Read 6 rows from smoking_21.
+NOTE: Wrote y (12 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA y
+
+
+NOTE: Read 12 rows from y.
+NOTE: Wrote y (12 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA y
+
+
+NOTE: Read 12 rows from y.
+NOTE: Wrote y (12 rows, 16 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: DATA y3
+
+
+NOTE: Read 12 rows from y.
+NOTE: Wrote y3 (12 rows, 17 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA y3
+
+
+NOTE: Read 12 rows from y3.
+NOTE: Wrote y3 (12 rows, 18 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA y3
+
+
+NOTE: Read 12 rows from y3.
+NOTE: Wrote y3 (12 rows, 19 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.
+NOTE: PROC FREQ
+NOTE: PROC FREQ statement used.

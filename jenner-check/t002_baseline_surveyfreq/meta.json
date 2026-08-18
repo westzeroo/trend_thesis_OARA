@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_baseline_surveyfreq",
+  "source_file": "Baselinechar_OA_RA.sas",
+  "source_blob_sha": "ee6a71689c91c1142475070b39db562e7a0372e4",
+  "source_commit": "be44e2fbe5f6bcec46cfc9937cb0612f105844e1",
+  "notes": "Table 1: weighted and crude baseline-characteristics tables via PROC SURVEYFREQ (strata/cluster/weight design), by subject, cross-tabbed against period. Original reads y7, the fully merged 2005-2021 KNHANES panel; this bundle seeds a 12-row y7-shaped mock dataset with the same columns (period, age_g, sex, town_t, bmi, grade, ho_incm, smoking, subject, kstrata, psu, wt_total), all rows sharing subject=1 (source's analytic-sample flag) so `by subject;` runs as source intends for the included analytic sample. All four PROC SORT / PROC SURVEYFREQ calls run unmodified from source."
+}
